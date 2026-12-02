@@ -1,0 +1,14 @@
+{
+  "name": "tool-protoc",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "mkdir -p gen && protoc --descriptor_set_out=gen/api.pb api.proto",
+        "cwd": "tools-polyglot/tool-protoc"
+      }
+    }
+  }
+}

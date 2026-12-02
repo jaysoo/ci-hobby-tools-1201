@@ -1,0 +1,14 @@
+{
+  "name": "tool-deno",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "deno check mod.ts",
+        "cwd": "tools-polyglot/tool-deno"
+      }
+    }
+  }
+}

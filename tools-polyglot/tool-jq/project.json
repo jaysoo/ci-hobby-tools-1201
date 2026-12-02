@@ -1,0 +1,14 @@
+{
+  "name": "tool-jq",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "jq -e '[.items[].n] | add == 3' data.json",
+        "cwd": "tools-polyglot/tool-jq"
+      }
+    }
+  }
+}
