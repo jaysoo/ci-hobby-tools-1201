@@ -62,5 +62,7 @@
       "dependsOn": ["^build"]
     }
   },
-  "analytics": false
+  "analytics": false,
+  "nxCloudId": "6b0f8ade28892cc2ce6213c6",
+  "nxCloudUrl": "https://staging.nx.app"
 }
